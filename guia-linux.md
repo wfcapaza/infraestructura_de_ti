@@ -123,12 +123,21 @@ caso-copia.txt  segundo-caso.txt
 
 - Cómo confirmé el archivo y el commit en GitHub:
 
-  Pendiente de publicación en GitHub.
+  Verifiqué que el archivo guia-linux.md se encuentra
+  publicado en mi repositorio de GitHub, en la rama main.
+  También revisé el historial de commits para comprobar
+  que los cambios quedaron registrados correctamente.
 
 - Una duda:
 
   ¿Cómo puedo copiar una carpeta completa, incluyendo
   todos sus archivos y subdirectorios?
+  
+  Para copiar una carpeta completa se utiliza el comando
+  cp con la opción -r, que permite realizar una copia
+  recursiva de todos los archivos y subdirectorios.
+
+  Ejemplo: cp -r docs respaldo
 
 - Si quedó pendiente, error o dificultad concreta:
 

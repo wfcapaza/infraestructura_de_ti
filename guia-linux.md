@@ -2,8 +2,8 @@
 # Clase 02 - Primeros comandos de Linux
 
 ## Identificación
-- Código de estudiante: [Completar]
-- Usuario de GitHub: [Completar]
+- Código de estudiante: wfcapaza@gmail.com
+- Usuario de GitHub: wfcapaza
 - Entorno utilizado: Kali Linux
 - Estado: Ejecutado
 - Ruta real de mi carpeta de práctica: /home/kali/ucps-s01-clase02
